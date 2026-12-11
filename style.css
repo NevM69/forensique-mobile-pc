@@ -1,0 +1,33 @@
+:root{--bg:#f4f5f2;--card:#fff;--ink:#16201c;--mute:#5b6a63;--line:#d9ded9;--acc:#16201c;--mob:#0f7a5a;--pc:#3552c4}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1412;--card:#171e1b;--ink:#e6ece9;--mute:#93a39b;--line:#2a3530;--acc:#e6ece9;--mob:#46c99f;--pc:#8ea2ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+header,main,footer{max-width:960px;margin:auto;padding:16px}
+h1{margin:8px 0 0;font:700 2rem/1.1 ui-monospace,monospace;letter-spacing:-.03em}
+h1 span{color:var(--mob)}
+header p,footer,.mute{color:var(--mute)}
+footer{font-size:.85rem;border-top:1px solid var(--line)}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+button,input,select,textarea{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--pc);outline-offset:2px}
+button[aria-selected=true],button.on{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+main.mobile{--acc:var(--mob)} main.pc{--acc:var(--pc)}
+h2{border-left:6px solid var(--acc);padding-left:10px}
+.card,details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+.badge{display:inline-block;font:700 .72rem ui-monospace,monospace;border:1px solid currentColor;border-radius:4px;padding:0 5px;margin-left:6px;vertical-align:middle}
+.A{color:var(--mob)} .B{color:var(--pc)} .C{color:#b26b00}
+.note{border-left:4px solid #b26b00}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+label.check{display:flex;gap:10px;padding:6px 0}
+input[type=checkbox]{width:18px;height:18px;flex:none;margin-top:3px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.grid{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.grid label{display:flex;flex-direction:column;font-size:.85rem;color:var(--mute)}
+.grid input,.grid select{color:var(--ink)}
+progress{width:100%;accent-color:var(--acc)}
+code{word-break:break-all;font-size:.85rem}
+a{color:var(--pc)}
